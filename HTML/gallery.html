@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KL-Frames</title>
+    <link rel="icon" href="Logo.png" type="image/png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Saira:ital,wght@0,100..900;1,100..900&family=Winky+Sans:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <section>
+            <img src="Logo.png" width="100px" class="logos" style="border-radius: 20px;">
+        </section>
+        <div class="mic" style="display: inline-flex;">
+            <button class="talk"><i class="fas fa-microphone-alt"></i></button>
+        </div>
+        <nav id="main-nav">
+            <ul id="test">
+                <li><a href="home.html">Home</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="#footer">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <div class="gallery" style="display: none;">
+        <div id="first" class="pic">
+            <p class="Heading">Our Captures At KL</p>
+            <div id="test">
+                <section class="frame-first" style="margin-left: 8%;">
+                    <a href="samyak.html"><img src="Folder-icon.png" width="100%" class="folder"></a>
+                    <p style="margin-top: 0;">SAMYAK PHOTOS</p>
+                </section>
+                <section class="frame-first">
+                    <a href="surabhi-1.html"><img src="Folder-icon.png" width="100%" class="folder"></a>
+                    <p style="margin-top: 0">SURABHI PHOTOS</p>
+                </section>
+                <section class="frame-first">
+                    <a href="normal.html"><img src="Folder-icon.png" width="100%" class="folder"></a>
+                    <p style="margin-top: 0;">NORMAL PHOTOS</p>
+                </section>
+            </div>
+        </div>
+        <div id="second">
+            <div>
+                <p class="Heading">Our Best Capture</p>
+                <div id="frame">
+                    <img src="https://i.ibb.co/0RkfxvP2/download.jpg" width="70%" class="nature"  onclick="openInNewTab(this.src)">
+                </div>
+            </div>
+        </div>
+    </div>
+    <script>
+        function openInNewTab(src) {
+            window.open(src, '_blank');
+        }
+    </script>
+    <script src="Login.js"></script>
+    <script src="app.js" defer></script>
+    <footer id="footer">
+        <p>&copy; 2025 KL-FRAMES. All rights reserved.</p>
+        <p id="foot"><p>Follow us on:</p>
+            <a href="https://www.instagram.com/klu_frames/" target="_blank">
+                <img src="https://cdn.pixabay.com/photo/2021/06/15/12/14/instagram-6338393_1280.png" width="50px" class="logos">
+            </a>
+        </p>
+    </footer>
+</body>
+</html>

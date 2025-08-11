@@ -1,0 +1,276 @@
+*{
+    font-family: 'Winky Sans', cursive;
+}
+
+body {
+    background-image: url("background.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    color: #333;
+    margin: 0;
+    padding: 0;
+    color: white;
+}
+
+header {
+    backdrop-filter: blur(10px);
+    color: white;
+    padding: 10px 0;
+    text-align: center;
+    font-size: 120%;
+}
+
+h1 {
+    margin-top: 0px;
+    font-size: 50px;
+    margin-bottom: 0.2%;
+}
+
+#main-nav {
+    list-style: none;
+    padding: 0;
+    font-size: 1.5em;
+    display: inline;
+    justify-content: center;
+    border-color: black;
+}
+
+#main-nav li {
+    display: inline;
+    margin: 0 15px;
+}
+
+#main-nav a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 15px;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 10px;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(0px);
+    -webkit-backdrop-filter: blur(0px);
+}
+
+#main-nav a:hover {
+    background: rgba(255, 255, 255, 0.15);
+    border-radius: 10px;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(0px);
+    -webkit-backdrop-filter: blur(0px);
+    border: 2px solid white;
+}
+
+#main-nav a:active {
+    background: rgba(255, 255, 255, 0.27);
+    border-radius: 10px;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(4.6px);
+    -webkit-backdrop-filter: blur(4.6px);
+    border: 2px solid white;
+}
+
+div {
+    border-radius: 20px;
+    backdrop-filter: blur(15px);
+    margin-right: 10%;
+    margin-left: 10%;
+}
+
+#first {
+    padding: 20px;
+    margin-top: 90px;
+    backdrop-filter: blur(15px);
+}
+
+#second {
+    margin-top: 20px;
+    margin-bottom: 90px;
+    padding: 20px;
+}
+
+main {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+h2 {
+    text-align: center;
+    font-size: 2.5em;
+    margin-top: 20px;;
+}
+
+p {
+    text-align: center;
+    font-size: 1.4em;
+    margin: 10px 0;
+}
+
+footer {
+    font-family: 'Winky Sans';
+    padding-top: 1px;
+    backdrop-filter: blur(100px);
+    color: white;
+    text-align: center;
+    padding-bottom: 1px;
+    width: 100%;
+}
+
+#foot {
+    margin-bottom: 1%;
+}
+
+a {
+    text-decoration: none;
+}
+
+.logos {
+    margin-top: 10px;
+    border-radius: 10px;
+}
+
+.Heading {
+    font-size: 70px;
+}
+
+.image {
+    box-shadow: 15px 10px 30px rgba(4, 3, 2, 1);
+    transition: all 0.4s ease;
+}
+
+.image:hover {
+    transform: scale(1.05);
+    transition: transform 0.3s ease;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+    cursor: pointer;
+}
+
+#frame {
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 10px;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    margin-bottom: 5%;
+}
+
+.nature {
+    margin-left: 14.5%;
+    margin-top: 5%;
+    margin-bottom: 5%;
+    border-radius: 15px;
+    box-shadow: 15px 10px 30px rgba(4, 3, 2, 1);
+    transition: all 0.4s ease;
+}
+
+.nature:hover {
+    transform: scale(1.05);
+    transition: transform 0.3s ease;
+    border-radius: 0;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+    cursor: pointer;
+}
+
+#redirect {
+    font-size: x-large;
+    color: #7F00FF;
+    padding: 10px 15px;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 10px;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(0px);
+    -webkit-backdrop-filter: blur(0px);
+}
+
+#redirect:hover {
+    background: rgba(255, 255, 255, 0.15);
+    border-radius: 10px;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(0px);
+    -webkit-backdrop-filter: blur(0px);
+}
+
+#redirect:active {
+    background: rgba(255, 255, 255, 0.27);
+    border-radius: 10px;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(4.6px);
+    -webkit-backdrop-filter: blur(4.6px);
+}
+
+#sec-sec-img {
+    margin-bottom: 3%;
+    margin-left: 6.5%;
+    box-shadow: 15px 10px 30px rgba(4, 3, 2, 1);
+    transition: all 0.4s ease;
+}
+
+#sec-sec-img:hover {
+    transform: scale(1.05);
+    transition: transform 0.3s ease;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+    cursor: pointer;
+}
+
+#test{
+    display: inline-flex;
+}
+
+.frame-first {
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 10px;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    margin-right: 5%;
+    text-align: center;
+    transition: all 0.4s ease;
+}
+
+.folder {
+    transition: all 0.4s ease;
+}
+
+.folder:hover {
+    transform: scale(1.07);
+    transition: transform 0.3s ease;
+    cursor: pointer;
+}
+
+.arrow {
+  font-family: "Segoe UI Symbol", "Arial Unicode MS", "Noto Sans Symbols", sans-serif;
+  font-size: 24px;
+}
+
+.mic {
+    margin-right: -2.5%;
+    justify-content: center;
+}
+
+.mic i {
+    font-size: 200%;
+    color: white;
+    padding: 10% 10% 10% 10%;
+    margin: 0;
+}
+
+.talk {
+    border-radius: 10%;
+    color: white;
+    text-decoration: none;
+    border: 0 transparent;
+    padding: 12.5% 15px;
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(0px);
+    -webkit-backdrop-filter: blur(0px);
+}
+
+.mic:hover {
+    background: rgba(255, 255, 255, 0.15);
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(0px);
+    -webkit-backdrop-filter: blur(0px);
+    border: 2px solid white;
+    border-radius: 20%;
+}

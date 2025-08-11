@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KL-Frames</title>
+    <link rel="icon" href="Logo.png" type="image/png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Saira:ital,wght@0,100..900;1,100..900&family=Winky+Sans:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="login.css">
+    
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</head>
+<body>
+    <div class="login">
+        <h1 class="msg">Login to KL-FRAMES</h1>
+        <div class="wrapper">
+            <input type="text" class="input" id="username">
+            <label>Username</label>
+            <ion-icon name="person-outline" class="icons"></ion-icon>
+        </div>
+        <div class="wrapper">
+            <input type="password" class="input" id="password">
+            <label>Password</label>
+            <ion-icon name="lock-closed-outline" class="icons"></ion-icon>
+        </div>
+        <div class="wrapper">
+            <button class="login-btn" id="login-btn">Login</button>
+        </div>
+        <div class="error">
+            <p id="error-msg"></p>
+        </div>
+        <script src="Login.js"></script>
+    </div>
+</body>
+</html>
